@@ -54,7 +54,7 @@ Thu thập 5 thông tin đầu vào; nếu người dùng chưa có đủ, áp d
   3. Ghép món đó vào Combo cùng đồ uống lãi cao để kéo Food Cost tổng đơn xuống dưới 35%.
 
 ### Bước 3: Phân tích Ma trận Menu Engineering (4 Nhóm Món)
-Phân loại danh mục dựa trên 2 trục: **Biên lợi nhuận gộp (Contribution Margin = Giá bán − Giá vốn)** và **Độ phổ biến (Số lượng bán)**:
+Phân loại danh mục dựa trên 2 trục: **Biên lợi nhuận gộp (Contribution Margin = Giá bán - Giá vốn)** và **Độ phổ biến (Số lượng bán)**:
 1. **Stars (Lãi cao - Bán chạy)**: Giữ nguyên công thức, đặt ở vị trí "điểm vàng" trên menu (khung viền/góc trên bên phải), dùng làm món chữ ký (Signature).
 2. **Plowhorses (Lãi thấp - Bán chạy)**: Kéo khách nhưng ăn mòn biên lãi → tối ưu lại BOM, tăng giá nhẹ 5-8% hoặc bán kèm đồ uống/món phụ lãi cao.
 3. **Puzzles (Lãi cao - Bán chậm)**: Cần đẩy truyền thông, viết lại mô tả hấp dẫn hơn, chụp ảnh lại, đưa vào combo hoặc đào tạo nhân viên upsell.
