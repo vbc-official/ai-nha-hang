@@ -1,4 +1,4 @@
-# Tài liệu mẫu: AI Nhà Hàng (AI-33)
+# Tài liệu mẫu: AI Nhà Hàng
 
 ## Mẫu 1: Bảng Định lượng (BOM) & Tính Giá vốn Món ăn (Standard Recipe Card)
 
@@ -12,31 +12,31 @@
 | Nước sốt / Gia vị | ... | 100% | ... | ... | ... |
 | Bao bì mang đi (nếu có) | ... | 100% | ... | 1 bộ | ... |
 | **Tổng Giá vốn (Total Cost)** | | | | | **... đ** |
-| **Food Cost %** | `= Tổng Cost / Giá bán × 100%` | **Mục tiêu:** 28% – 35% | **Lãi gộp (CM):** | `= Giá bán - Cost` | **... đ** |
+| **Food Cost %** | `= Tổng Cost / Giá bán × 100%` | **Mục tiêu:** 28% - 35% | **Lãi gộp (CM):** | `= Giá bán - Cost` | **... đ** |
 
 ## Mẫu 2: Khung Hành động theo Ma trận Menu Engineering
 
 | Nhóm món | Đặc điểm (Lãi gộp / Độ phổ biến) | Chiến lược xử lý trên Thực đơn & Vận hành |
 |---|---|---|
-| **Stars** | Lãi gộp cao – Bán chạy | Đặt ở vị trí nổi bật (khung viền/góc phải trên), giữ ổn định chất lượng và định lượng. |
-| **Plowhorses** | Lãi gộp thấp – Bán chạy | Tăng giá nhẹ 5–8%, giảm nhẹ định lượng đắt hoặc bán kèm nước uống/món phụ lãi cao. |
-| **Puzzles** | Lãi gộp cao – Bán chậm | Viết lại mô tả kích thích vị giác, chụp ảnh mới, đưa vào Combo hoặc thưởng nhẹ nhân viên khi upsell. |
-| **Dogs** | Lãi gộp thấp – Bán chậm | Cắt khỏi menu để giảm tồn kho hỏng hóc, trừ khi là món phục vụ tệp khách đặc biệt (trẻ em/ăn chay). |
+| **Stars** | Lãi gộp cao - Bán chạy | Đặt ở vị trí nổi bật (khung viền/góc phải trên), giữ ổn định chất lượng và định lượng. |
+| **Plowhorses** | Lãi gộp thấp - Bán chạy | Tăng giá nhẹ 5-8%, giảm nhẹ định lượng đắt hoặc bán kèm nước uống/món phụ lãi cao. |
+| **Puzzles** | Lãi gộp cao - Bán chậm | Viết lại mô tả kích thích vị giác, chụp ảnh mới, đưa vào Combo hoặc thưởng nhẹ nhân viên khi upsell. |
+| **Dogs** | Lãi gộp thấp - Bán chậm | Cắt khỏi menu để giảm tồn kho hỏng hóc, trừ khi là món phục vụ tệp khách đặc biệt (trẻ em/ăn chay). |
 
 ## Mẫu 3: Bảng Tham chiếu Nhanh Tỷ lệ Thu hồi (Yield %) Phổ biến tại Bếp Việt
 
 | Nhóm nguyên liệu | Hao hụt sơ chế thường gặp | Yield % tham khảo |
 |---|---|---|
-| Cá lóc / Cá diêu hồng làm sạch | Đánh vảy, bỏ ruột, mang | 62% – 68% |
-| Tôm sú / Tôm thẻ lột vỏ rút chỉ | Bỏ đầu, vỏ, chỉ lưng | 55% – 62% |
-| Thịt ba rọi / Nạc dăm | Lọc da/mỡ thừa, cắt miếng | 88% – 93% |
-| Rau cải / Rau muống nhặt sạch | Bỏ gốc già, lá úa | 70% – 78% |
+| Cá lóc / Cá diêu hồng làm sạch | Đánh vảy, bỏ ruột, mang | 62% - 68% |
+| Tôm sú / Tôm thẻ lột vỏ rút chỉ | Bỏ đầu, vỏ, chỉ lưng | 55% - 62% |
+| Thịt ba rọi / Nạc dăm | Lọc da/mỡ thừa, cắt miếng | 88% - 93% |
+| Rau cải / Rau muống nhặt sạch | Bỏ gốc già, lá úa | 70% - 78% |
 
 ---
 
 ## Ví dụ thực tế: Tính Giá vốn & Thiết kế Combo cho Quán Cơm / Bistro Việt Nam
 
-**Món phân tích:** *Cá lóc kho tộ dùng kèm cơm niêu* — Giá bán đề xuất: **89.000đ** (chưa VAT).
+**Món phân tích:** *Cá lóc kho tộ dùng kèm cơm niêu* - Giá bán đề xuất: **89.000đ** (chưa VAT).
 
 1. **Tính BOM & Yield % cho 1 phần:**
    - Cá lóc đồng làm sạch (giá mua thô 85.000đ/kg; bỏ đầu, ruột, vảy còn **Yield 65%** → Giá thực tế = 85.000 / 0,65 = **130.769đ/kg**). Định lượng net 150g = **19.615đ**.
@@ -44,12 +44,12 @@
    - Nước dừa tươi, nước mắm nhĩ, tiêu xanh, hành ớt, đường thốt nốt (trọn gói) = **3.200đ**.
    - Gạo ST25 nấu cơm niêu (36.000đ/kg gạo sống, định lượng 120g gạo sống/niêu) = **4.320đ**.
    - **Tổng Giá vốn (Cost)** = 19.615 + 3.889 + 3.200 + 4.320 = **31.024đ**.
-   - **Food Cost %** = 31.024 / 89.000 = **34,86%** (đạt ngưỡng mục tiêu 28%–35%), **Lãi gộp** = **57.976đ**.
+   - **Food Cost %** = 31.024 / 89.000 = **34,86%** (đạt ngưỡng mục tiêu 28%-35%), **Lãi gộp** = **57.976đ**.
 
 2. **Mô tả món kích thích vị giác (19 từ):**
    > *"Cá lóc đồng cắt khúc săn chắc, kho liu riu trong tộ đất với nước dừa xiêm, tiêu xanh thơm nồng và tóp mỡ giòn rụm."*
 
-3. **Combo tăng AOV (Combo Trưa Trọn Vị — 109.000đ, tiết kiệm 15.000đ so với gọi lẻ 124.000đ):**
+3. **Combo tăng AOV (Combo Trưa Trọn Vị - 109.000đ, tiết kiệm 15.000đ so với gọi lẻ 124.000đ):**
    - Gồm: 1 Cá lóc kho tộ cơm niêu (89.000đ, Cost 31.024đ) + 1 Trà tắc mật ong (giá lẻ 35.000đ, Cost 5.200đ).
    - **Tổng Cost Combo** = 36.224đ → **Food Cost % Combo** = 36.224 / 109.000 = **33,23%**.
    - **Kết quả:** Food Cost giảm từ 34,86% xuống 33,23%, còn **Lãi gộp tuyệt đối tăng từ 57.976đ lên 72.776đ/đơn** (+25,5%).
