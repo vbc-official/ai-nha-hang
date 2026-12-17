@@ -1,12 +1,13 @@
 # AI Nhà Hàng
 
-> **Tạo thực đơn và tính giá vốn món ăn.** - Dành cho **Chủ nhà hàng** | Phân nhóm: **Việt Nam** | Danh mục: `New Skills, Business, Made for Vietnam`
+> **EN:** Design restaurant menus and calculate food costs | **VI:** Tạo thực đơn và tính giá vốn món ăn
+> **Target Users / Đối tượng:** Restaurant Owners / Chủ nhà hàng | **Group:** Việt Nam | **Categories:** `New Skills, Business, Made for Vietnam`
 
-Tạo thực đơn và tính giá vốn món ăn.
+Design restaurant menus and calculate food costs. Tạo thực đơn và tính giá vốn món ăn.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Khi mở quán mới hoặc làm mới thực đơn (menu revamp) cần chốt danh sách món, định giá bán và kiểm soát biên lợi nhuận gộp.
 - Khi giá nguyên liệu đầu vào biến động (thịt, hải sản, rau củ, gia vị) khiến tỷ lệ Food Cost tăng vượt ngưỡng an toàn và cần tính lại giá bán hoặc điều chỉnh định lượng.
@@ -14,7 +15,7 @@ Tạo thực đơn và tính giá vốn món ăn.
 - Khi cần viết lại mô tả món ăn trên menu/app giao đồ ăn (ShopeeFood, GrabFood) và thiết kế combo/upsell để nâng **AOV (Average Order Value)**.
 - Khi cần kiểm tra chênh lệch chi phí giữa bán tại chỗ (dine-in) và bán mang đi/app giao hàng (bao bì + chiết khấu sàn).
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Chuẩn hóa Định lượng & Tính Hao hụt Sơ chế (BOM & Yield %)
 2. Tính Giá vốn Món ăn (Food Cost %) & Định giá Bán
@@ -23,30 +24,30 @@ Tạo thực đơn và tính giá vốn món ăn.
 5. Ngưỡng Tham chiếu Food Cost % Theo Phân khúc F&B Việt Nam
 6. Quy tắc Tâm lý Giá & Trình bày Thực đơn
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-nha-hang/SKILL.md](./skills/ai-nha-hang/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-nha-hang/references/templates.md](./skills/ai-nha-hang/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-nha-hang/SKILL.md](./skills/ai-nha-hang/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-nha-hang/references/templates.md](./skills/ai-nha-hang/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-nha-hang.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-nha-hang/` vào:
+### Antigravity (Plugin)
+Copy `ai-nha-hang/` into your plugins directory / Chép thư mục `ai-nha-hang/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-nha-hang\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-nha-hang/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-nha-hang/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-nha-hang/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

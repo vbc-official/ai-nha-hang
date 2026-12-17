@@ -13,6 +13,8 @@ metadata:
 
 # AI Nhà Hàng
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này giúp chủ nhà hàng, quán ăn, bếp trưởng và quản lý F&B xây dựng thực đơn có lợi nhuận cao: chuẩn hóa định lượng nguyên liệu (**BOM**), tính chính xác **giá vốn món ăn (Food Cost %)** sau khi tính **hao hụt sơ chế (Yield %)**, phân loại danh mục theo **Menu Engineering Matrix**, viết mô tả món ăn hấp dẫn và thiết kế combo tăng giá trị đơn hàng trung bình (**AOV**).
 
 ## Khi nào kích hoạt (When to Use)
