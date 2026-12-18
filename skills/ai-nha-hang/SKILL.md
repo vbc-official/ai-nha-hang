@@ -1,14 +1,7 @@
 ---
 name: ai-nha-hang
-description: Tạo thực đơn nhà hàng/F&B, định lượng công thức chuẩn (BOM), tính giá vốn món ăn (Food Cost % mục tiêu 28-35% có xử lý hao hụt Yield %), phân tích ma trận Menu Engineering (Stars, Plowhorses, Puzzles, Dogs), viết mô tả món kích thích vị giác và thiết kế combo tăng AOV.
-metadata:
-  code: AI-33
-  title: "AI Nhà Hàng"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Chủ nhà hàng"
-  menu_categories: ["New Skills", "Business", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Nhà Hàng: Tạo thực đơn nhà hàng/F&B, định lượng công thức chuẩn (BOM), tính giá vốn món ăn (Food Cost % mục tiêu 28-35% có xử lý hao hụt Yield %), phân tích ma trận Menu Engineering (Stars, Plowhorses, Puzzles, Dogs), viết mô tả món kích thích vị giác và thiết kế combo tăng AOV.
 ---
 
 # AI Nhà Hàng

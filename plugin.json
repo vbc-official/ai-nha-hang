@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-nha-hang",
-  "homepage": "https://github.com/vbc-official/ai-nha-hang",
+  "homepage": "https://github.com/vbc-official",
   "description": "Design restaurant menus and calculate food costs. Tạo thực đơn và tính giá vốn món ăn. Target: Restaurant Owners / Chủ nhà hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
