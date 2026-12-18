@@ -1,6 +1,6 @@
 {
   "name": "ai-nha-hang",
-  "displayName": "AI Nhà Hàng - Design restaurant menus and calculate food costs | Tạo thực đơn và tính giá vốn món ăn",
+  "displayName": "AI Nhà Hàng - Tạo thực đơn và tính giá vốn món ăn",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-nha-hang",
   "homepage": "https://github.com/vbc-official",
-  "description": "Design restaurant menus and calculate food costs. Tạo thực đơn và tính giá vốn món ăn. Target: Restaurant Owners / Chủ nhà hàng.",
+  "description": "Tạo thực đơn và tính giá vốn món ăn. Đối tượng: Chủ nhà hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi mở quán mới hoặc làm mới thực đơn (menu revamp) cần chốt danh sách món, định giá bán và kiểm soát biên lợi nhuận gộp",

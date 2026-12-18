@@ -1,13 +1,13 @@
 # AI Nhà Hàng
 
-> **EN:** Design restaurant menus and calculate food costs | **VI:** Tạo thực đơn và tính giá vốn món ăn
-> **Target Users / Đối tượng:** Restaurant Owners / Chủ nhà hàng | **Group:** Việt Nam | **Categories:** `New Skills, Business, Made for Vietnam`
+> **Mô tả:** Tạo thực đơn và tính giá vốn món ăn
+> **Đối tượng:** Chủ nhà hàng | **Nhóm:** Việt Nam | **Danh mục:** `New Skills, Business, Made for Vietnam`
 
-Design restaurant menus and calculate food costs. Tạo thực đơn và tính giá vốn món ăn.
+Tạo thực đơn và tính giá vốn món ăn.
 
 ---
 
-## When to Use / Khi nào sử dụng
+## Khi nào sử dụng
 
 - Khi mở quán mới hoặc làm mới thực đơn (menu revamp) cần chốt danh sách món, định giá bán và kiểm soát biên lợi nhuận gộp.
 - Khi giá nguyên liệu đầu vào biến động (thịt, hải sản, rau củ, gia vị) khiến tỷ lệ Food Cost tăng vượt ngưỡng an toàn và cần tính lại giá bán hoặc điều chỉnh định lượng.
@@ -15,7 +15,7 @@ Design restaurant menus and calculate food costs. Tạo thực đơn và tính g
 - Khi cần viết lại mô tả món ăn trên menu/app giao đồ ăn (ShopeeFood, GrabFood) và thiết kế combo/upsell để nâng **AOV (Average Order Value)**.
 - Khi cần kiểm tra chênh lệch chi phí giữa bán tại chỗ (dine-in) và bán mang đi/app giao hàng (bao bì + chiết khấu sàn).
 
-## Workflow / Quy trình thực hiện
+## Quy trình thực hiện
 
 1. Chuẩn hóa Định lượng & Tính Hao hụt Sơ chế (BOM & Yield %)
 2. Tính Giá vốn Món ăn (Food Cost %) & Định giá Bán
@@ -24,42 +24,42 @@ Design restaurant menus and calculate food costs. Tạo thực đơn và tính g
 5. Ngưỡng Tham chiếu Food Cost % Theo Phân khúc F&B Việt Nam
 6. Quy tắc Tâm lý Giá & Trình bày Thực đơn
 
-## Inside This Skill / Tài liệu bên trong
+## Tài liệu bên trong
 
-- [skills/ai-nha-hang/SKILL.md](./skills/ai-nha-hang/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
-- [skills/ai-nha-hang/references/templates.md](./skills/ai-nha-hang/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+- [skills/ai-nha-hang/SKILL.md](./skills/ai-nha-hang/SKILL.md) - Tài liệu hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và tiêu chuẩn kiểm tra.
+- [skills/ai-nha-hang/references/templates.md](./skills/ai-nha-hang/references/templates.md) - Biểu mẫu và ví dụ thực tế sẵn sàng áp dụng.
 
 ---
 
-## Installation / Cài đặt
+## Hướng dẫn cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-nha-hang.git
 ```
 
-### Antigravity (Plugin)
-Copy `ai-nha-hang/` into your plugins directory / Chép thư mục `ai-nha-hang/` vào:
+### Antigravity (Dạng Plugin)
+Chép thư mục `ai-nha-hang/` vào thư mục plugins:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-nha-hang\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-nha-hang/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
-Copy `skills/ai-nha-hang/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Dạng Skill độc lập)
+Chép thư mục `skills/ai-nha-hang/` vào `~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án của bạn.
 
 ---
 
-## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+## Chức năng Cốt lõi
 
-1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-nha-hang/SKILL.md` and bilingual templates in `skills/ai-nha-hang/references/templates.md`.
-2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+1. **Thực thi AI có cấu trúc:** Nạp toàn bộ quy trình vận hành trong `skills/ai-nha-hang/SKILL.md` và biểu mẫu chuẩn tại `skills/ai-nha-hang/references/templates.md`.
+2. **Kiểm tra dữ liệu đầu vào:** Xác thực các trường ngữ cảnh bắt buộc (`goal`, `context`, `audience`, `outputFormat`) trước khi thực thi.
 
-### Sample Prompts / Câu lệnh mẫu
+### Câu lệnh mẫu
 - *"Khi mở quán mới hoặc làm mới thực đơn (menu revamp) cần chốt danh sách món, định giá bán và kiểm soát biên lợi nhuận gộp"*
 - *"Khi giá nguyên liệu đầu vào biến động (thịt, hải sản, rau củ, gia vị) khiến tỷ lệ Food Cost tăng vượt ngưỡng an toàn và cần tính lại giá bán hoặc điều chỉnh định lượng"*
 - *"Khi cần phân tích dữ liệu bán hàng hiện tại để biết món nào đang "kéo lãi" (Stars), món nào bán chạy nhưng lãi mỏng (Plowhorses), món lãi cao nhưng ít người gọi (Puzzles) và món cần cắt bỏ (Dogs)"*
 
 ---
 
-## License / Giấy phép
+## Giấy phép
 
-Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Bản quyền (c) 2026 Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC).
+Xuất bản bởi [Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://github.com/vbc-official).

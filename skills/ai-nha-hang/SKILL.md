@@ -1,16 +1,16 @@
 ---
 name: ai-nha-hang
 description: >-
-  Use when applying AI Nhà Hàng: Tạo thực đơn nhà hàng/F&B, định lượng công thức chuẩn (BOM), tính giá vốn món ăn (Food Cost % mục tiêu 28-35% có xử lý hao hụt Yield %), phân tích ma trận Menu Engineering (Stars, Plowhorses, Puzzles, Dogs), viết mô tả món kích thích vị giác và thiết kế combo tăng AOV.
+  Kích hoạt khi: Tạo thực đơn nhà hàng/F&B, định lượng công thức chuẩn (BOM), tính giá vốn món ăn (Food Cost % mục tiêu 28-35% có xử lý hao hụt Yield %), phân tích ma trận Menu Engineering (Stars, Plowhorses, Puzzles, Dogs), viết mô tả món kích thích vị giác và thiết kế combo tăng AOV.
 ---
 
 # AI Nhà Hàng
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này giúp chủ nhà hàng, quán ăn, bếp trưởng và quản lý F&B xây dựng thực đơn có lợi nhuận cao: chuẩn hóa định lượng nguyên liệu (**BOM**), tính chính xác **giá vốn món ăn (Food Cost %)** sau khi tính **hao hụt sơ chế (Yield %)**, phân loại danh mục theo **Menu Engineering Matrix**, viết mô tả món ăn hấp dẫn và thiết kế combo tăng giá trị đơn hàng trung bình (**AOV**).
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Khi mở quán mới hoặc làm mới thực đơn (menu revamp) cần chốt danh sách món, định giá bán và kiểm soát biên lợi nhuận gộp.
 - Khi giá nguyên liệu đầu vào biến động (thịt, hải sản, rau củ, gia vị) khiến tỷ lệ Food Cost tăng vượt ngưỡng an toàn và cần tính lại giá bán hoặc điều chỉnh định lượng.
@@ -18,7 +18,7 @@ Kỹ năng này giúp chủ nhà hàng, quán ăn, bếp trưởng và quản l�
 - Khi cần viết lại mô tả món ăn trên menu/app giao đồ ăn (ShopeeFood, GrabFood) và thiết kế combo/upsell để nâng **AOV (Average Order Value)**.
 - Khi cần kiểm tra chênh lệch chi phí giữa bán tại chỗ (dine-in) và bán mang đi/app giao hàng (bao bì + chiết khấu sàn).
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Thu thập 5 thông tin đầu vào; nếu người dùng chưa có đủ, áp dụng **Smart Defaults** phù hợp thị trường F&B Việt Nam và nêu rõ giả định:
 
@@ -28,7 +28,7 @@ Thu thập 5 thông tin đầu vào; nếu người dùng chưa có đủ, áp d
 4. **Dữ liệu bán hàng (nếu phân tích Menu Engineering)** *(Default: Chưa có dữ liệu thực tế → phân tích giả định theo cấu trúc giá vốn & sức hấp dẫn dự kiến)*.
 5. **Kênh bán chính** *(Default: Ăn tại chỗ kết hợp Giao hàng qua app; lưu ý phí sàn ~20%-28% nếu bán qua app để tính giá riêng hoặc bao bì)*.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 ### Bước 1: Chuẩn hóa Định lượng & Tính Hao hụt Sơ chế (BOM & Yield %)
 - Lập **Bill of Materials (BOM)** cho từng món gồm: Nguyên liệu chính, nguyên liệu phụ, gia vị/nước sốt (tính theo % hoặc định mức chuẩn) và bao bì (nếu mang đi).
@@ -70,7 +70,7 @@ Phân loại danh mục dựa trên 2 trục: **Biên lợi nhuận gộp (Contr
 - Tránh xếp cột giá thẳng hàng dọc (giúp khách chú ý vào mô tả món thay vì so sánh giá thuần túy).
 - Đặt món **Stars** ở vùng mắt nhìn đầu tiên (góc trên bên phải hoặc khung đóng viền) và dùng món giá cao làm "mỏ neo giá" (Price Anchoring).
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Xuất bộ tài liệu vận hành thực đơn gồm 4 phần:
 
@@ -82,7 +82,7 @@ Xuất bộ tài liệu vận hành thực đơn gồm 4 phần:
 > **Lưu ý vận hành bếp:** Mỗi công thức chuẩn nên gắn kèm ảnh chụp thành phẩm mẫu và định lượng muỗng/vá/chén chuẩn để nhân viên mới dễ thực hiện đồng nhất.
 > Khi giá nguyên liệu đầu vào biến động trên 10%, cần chạy lại bảng BOM để cập nhật Food Cost % kịp thời.
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi bàn giao, đối chiếu mẫu chuẩn tại [references/templates.md](./references/templates.md) và kiểm tra:
 
